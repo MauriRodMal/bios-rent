@@ -10,7 +10,7 @@ El proyecto se centra en el análisis y diseño de un sistema informático para 
 
 ### Gestión de clientes y usuarios
 
-- Identificación de los actores que interactúan con el sistema.
+- Identificación y descripción de los actores que interactúan con el sistema.
 - Definición de las responsabilidades de clientes y empleados.
 - Modelado de usuarios y sus relaciones con las funcionalidades del sistema.
 
@@ -18,7 +18,7 @@ El proyecto se centra en el análisis y diseño de un sistema informático para 
 
 - Administración de la información de los vehículos.
 - Modelado de sucursales y su relación con los empleados y los vehículos.
-- Definición de restricciones relacionadas con la matrícula, los identificadores y la ubicación de los vehículos.
+- Definición de restricciones relacionadas con las matrículas, los identificadores y la ubicación de los vehículos.
 
 ### Gestión de alquileres
 
@@ -40,13 +40,13 @@ El proyecto se centra en el análisis y diseño de un sistema informático para 
 
 ## Documentación
 
-La documentación del proyecto incluye el análisis de requerimientos, la descripción de actores, los casos de uso, la planificación, el análisis de riesgos y los modelos utilizados para representar la estructura y el comportamiento del sistema.
+La documentación del proyecto reúne el análisis de requerimientos, la descripción de actores, los casos de uso, la planificación, el análisis de riesgos y los modelos utilizados para representar la estructura y el comportamiento del sistema.
 
 - [BIOS Rent — Documentación del proyecto (PDF)](BIOSRENT-PrimeraParte.pdf)
 
 ## Estado del proyecto
 
-Proyecto académico de análisis y diseño de sistemas, con documentación organizada en distintas etapas.
+Proyecto académico de análisis y diseño de sistemas. La documentación se organiza en distintas etapas que abarcan el análisis y el modelado de la solución propuesta.
 
 ## Diagramas
 
@@ -56,10 +56,6 @@ El modelo conceptual representa las principales entidades del sistema, sus atrib
 
 ![Modelo conceptual de BIOS Rent](images/MC.PNG)
 
-### Ilustración del sistema
-
-![Ilustración del sistema de alquiler de vehículos](images/Car-Rent.jpg)
-
 ## Autor
 
 **Mauricio Rodriguez**
@@ -67,3 +63,9 @@ El modelo conceptual representa las principales entidades del sistema, sus atrib
 GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
 
 Repositorio: [BIOS Rent](https://github.com/MauriRodMal/bios-rent)
+
+---
+
+<p align="center">
+  <img src="images/Car-Rent.jpg" alt="BIOS Rent - Sistema de alquiler de vehículos" width="100%">
+</p>
