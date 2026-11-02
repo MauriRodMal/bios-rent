@@ -47,10 +47,6 @@ La documentación del proyecto se organiza en dos entregas que abarcan el análi
 - [BIOS Rent — Primera parte de la documentación (PDF)](images/Bios-Rent-PrimeraParte.pdf)
 - [BIOS Rent — Segunda parte de la documentación (PDF)](images/Bios-Rent-SegundaParte.pdf)
 
-## Estado del proyecto
-
-Proyecto académico de análisis y diseño de sistemas. La documentación se desarrolla por etapas e incluye el análisis de requerimientos, el modelado del sistema, el diseño de la solución y la investigación de aspectos relevantes para su futura implementación.
-
 ## Diagramas
 
 ### Modelo conceptual
