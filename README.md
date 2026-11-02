@@ -35,18 +35,21 @@ El proyecto se centra en el análisis y diseño de un sistema informático para 
 - Elaboración de casos de uso en alto nivel.
 - Desarrollo del diagrama de casos de uso.
 - Modelado conceptual del sistema y definición de sus restricciones.
-- Elaboración de diagramas de comportamiento y contratos de software.
+- Elaboración de diagramas de comportamiento, contratos de software y diagramas de clases de diseño.
+- Aplicación de patrones de diseño para favorecer el desacoplamiento y la mantenibilidad.
+- Investigación de testing y definición de pruebas previstas para funcionalidades del sistema.
 - Planificación del proyecto y análisis de riesgos.
 
 ## Documentación
 
-La documentación del proyecto reúne el análisis de requerimientos, la descripción de actores, los casos de uso, la planificación, el análisis de riesgos y los modelos utilizados para representar la estructura y el comportamiento del sistema.
+La documentación del proyecto se organiza en dos entregas que abarcan el análisis, el diseño y las investigaciones relacionadas con la solución propuesta.
 
-- [BIOS Rent — Documentación del proyecto (PDF)](BIOSRENT-PrimeraParte.pdf)
+- [BIOS Rent — Primera parte de la documentación (PDF)](images/Bios-Rent-PrimeraParte.pdf)
+- [BIOS Rent — Segunda parte de la documentación (PDF)](images/Bios-Rent-SegundaParte.pdf)
 
 ## Estado del proyecto
 
-Proyecto académico de análisis y diseño de sistemas. La documentación se organiza en distintas etapas que abarcan el análisis y el modelado de la solución propuesta.
+Proyecto académico de análisis y diseño de sistemas. La documentación se desarrolla por etapas e incluye el análisis de requerimientos, el modelado del sistema, el diseño de la solución y la investigación de aspectos relevantes para su futura implementación.
 
 ## Diagramas
 
@@ -55,6 +58,24 @@ Proyecto académico de análisis y diseño de sistemas. La documentación se org
 El modelo conceptual representa las principales entidades del sistema, sus atributos, relaciones y restricciones de negocio.
 
 ![Modelo conceptual de BIOS Rent](images/MC.PNG)
+
+### Diagrama de comunicación
+
+Representa las interacciones entre los objetos involucrados en el proceso de alquiler de vehículos, mostrando los mensajes intercambiados y el orden de ejecución de las operaciones.
+
+![Diagrama de comunicación de alquiler](images/Diagrama-Comunicacion-Alquiler.PNG)
+
+### Diagrama de clases de diseño
+
+Representa una vista parcial de la estructura del software, incluyendo las clases, sus atributos, operaciones y relaciones. Este modelo sirve como base para organizar los componentes de la solución propuesta.
+
+![Diagrama de clases de diseño de BIOS Rent](images/Diagrama-Diseño.PNG)
+
+### Patrón de diseño Factory
+
+Se presenta un ejemplo del patrón Factory aplicado a la creación de controladores. Su propósito es desacoplar la creación de instancias de las clases que las utilizan, facilitando el mantenimiento y los posibles cambios en la implementación.
+
+![Patrón Factory en BIOS Rent](images/Patron-Fabrica.PNG)
 
 ## Autor
 
